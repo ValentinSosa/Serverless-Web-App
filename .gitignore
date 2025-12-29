@@ -1,13 +1,17 @@
 # Terraform
-.terraform/
+**/.terraform/
 *.tfstate
-*.tfstate.backup
-.crash.log
-terraform.tfvars
+*.tfstate.*
+.terraform.lock.hcl
 
 # Node / Next
 node_modules/
 .next/
+out/
 
-# OS
-.DS_Store
+# Env
+.env
+.env.local
+
+# Logs
+*.log
